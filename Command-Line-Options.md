@@ -1,7 +1,11 @@
 Help (-? or -h)
+
 For help type:
+
 lvb -?
+
 Algorithm Selection (-a)
+
 LVB has three algorithms for updating the current phylogenetic tree during its heuristic search. The first algorithm (-a0) utilises branch-swapping algorithms in an alternating procedure, interchanging between nearest-neighbour interchange (NNI) and subtree pruning-regrafting (SPR) for any given number of iterations as a method of refining topologies in a hill-climbing methodology. The second algorithm (-a1) incorporates tree bisection-reconnection (TBR) into the iterative alternating procedure of algorithm one. The third algorithm (-a2) operates a self-learning approach whereby branch-swapping algorithms are selected based on previous success/failures at identifying more parsimonious phylogenies.
 
 The default is algorithm -a0 (NNI + SPR)
