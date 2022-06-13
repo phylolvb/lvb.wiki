@@ -4,4 +4,6 @@ Wiki:
 
 [Command-Line Options](https://github.com/phylolvb/lvb/wiki/Command-Line-Options)
 
+[Support](https://github.com/phylolvb/lvb/wiki/Support)
+
 [Acknowledgements](https://github.com/phylolvb/lvb/wiki/Acknowledgements)
