@@ -1,1 +1,1 @@
-Please send any questions or LVB bug reports to: [Daniel.Barker@ed.ac.uk](mailto:Daniel.Barker@ed.ac.uk)
+Please send any questions or LVB bug reports to [Daniel.Barker@ed.ac.uk](mailto:Daniel.Barker@ed.ac.uk) or [Joseph.Guscott@ed.ac.uk](mailto:Joseph.Guscott@ed.ac.uk)
