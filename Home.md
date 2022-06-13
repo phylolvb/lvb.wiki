@@ -1,4 +1,4 @@
-Wiki:
+This wiki guide relates to LVB 4.0 (June 2022)
 
 [Download and Installation](https://github.com/phylolvb/lvb/wiki/Download-and-Installation)
 
