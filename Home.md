@@ -1,5 +1,3 @@
-# LVB
-
 ![Build](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge) </br></br>
 [![Release Version](https://img.shields.io/badge/Latest%20release-v3.5-blue?style=for-the-badge)](https://github.com/phylolvb/lvb/releases/tag/3.5) 
 ![Code Coverage](https://img.shields.io/badge/Code%20Coverage-%23%23%23-green?style=for-the-badge)
