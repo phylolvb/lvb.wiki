@@ -2,6 +2,11 @@ This wiki guide relates to LVB 4.0 (June 2022)
 
 #### ***Downloading source code***
 
+Latest stable version:
+
+* [LVB 3.5](https://github.com/phylolvb/lvb/archive/refs/tags/3.5.tar.gz)
+
+Current version:
 ~~~~
 git clone https://github.com/phylolvb/lvb 
 ~~~~
