@@ -1,12 +1,12 @@
 This wiki guide relates to LVB 4.0 (June 2022)
 
-### Downloading source code:
+#### Downloading source code:
 
 ~~~~
 git clone https://github.com/phylolvb/lvb 
 ~~~~
 
-***Building LVB:***
+#### ***Building LVB:***
 
 Serial array version:
 ~~~~
