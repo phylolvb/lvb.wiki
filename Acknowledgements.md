@@ -1,1 +1,0 @@
-Most of the above documentation for infile is taken from the PHYLIP manual. We wish to thank Joe Felsenstein for making PHYLIP freely available (Felsenstein 1993).
