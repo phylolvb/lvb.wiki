@@ -28,7 +28,7 @@ MapReduce version:
 make -f Makefile.MAPREDUCE
 ~~~~
 
-When compiling the MapReduce version of LVB, the MRMPI library may need to be recompiled to work with some versions of the openMPI library. The can be achieved by:
+When compiling the MapReduce version of LVB, the MRMPI library may need to be recompiled to work with some versions of the openMPI library. This can be achieved by:
 
 ~~~
 cd libs/mrmpi/mrmpi-7Apr14/src/
@@ -37,9 +37,7 @@ make mpicc
 ~~~ 
 
 
-Alternatively, the latest stable version can be downloaded and compiled:
-
-* [LVB.3.5.tar.gz](https://github.com/phylolvb/lvb/archive/refs/tags/3.5.tar.gz)
+Alternatively, the latest stable version can be downloaded ([LVB.3.5.tar.gz](https://github.com/phylolvb/lvb/archive/refs/tags/3.5.tar.gz)) and compiled:
 
 [Command-Line Options](https://github.com/phylolvb/lvb/wiki/Command-Line-Options)
 
