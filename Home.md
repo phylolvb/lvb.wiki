@@ -1,9 +1,8 @@
 This wiki guide relates to LVB 4.0 (June 2022)
 
+# LVB
 
-
-Getting Started
----
+# Getting Started
 
 ***Download and Compile***
 
@@ -56,10 +55,87 @@ make -f Makefile.MAPREDUCE test
 
 Should any test fail, this may indicate that LVB may not work as intended on your machine.
 
----
+# Tutorial
+
+# Command-line Options
+
+# Development
+
+LVB has been in active development since 2003.
+
+***Collaborators***
+
+Current:
+* Daniel Barker
+* Joseph Guscott
+
+Previous:
+* Chang Sik Kim
+* Chris Wood
+* Fernando Guntoro
+* Martyn Winn
+* Maximilian Strobl
+* Miguel Pinheiro
+
+***Releases***
+
+* LVB 3.0 (July 2014)
+* LVB 3.1 (July 2014)
+* LVB 3.2 (April 2015)
+* LVB 3.3 (May 2015)
+* LVB 3.4 (October 2015)
+* LVB 3.5 (February 2019)
+
+***References***
+
+* Barker, D., 2004. LVB: parsimony and simulated annealing in the search for phylogenetic trees. Bioinformatics (Oxford, England), 20(2), pp.274-275. https://doi.org/10.1093/bioinformatics/btg402 
+* Strobl, M.A. and Barker, D., 2016. On simulated annealing phase transitions in phylogeny reconstruction. Molecular phylogenetics and evolution, 101, pp.46-55. https://dx.doi.org/10.1016/j.ympev.2016.05.001
+* Barker, D. 1999. Simulated annealing in the Search for Phylogenetic Trees. PhD Thesis, University of Edinburgh. [http](https://hdl.handle.net/1842/10326)[s](https://hdl.handle.net/1842/10326)[://hdl.handle.net/1842/10326](https://hdl.handle.net/1842/10326)
+
+# Acknowledgements
+
+Most of the above documentation for infile is taken from the PHYLIP manual. We wish to thank Joe Felsenstein for making PHYLIP freely available [(Felsenstein 1993)](https://evolution.genetics.washington.edu/phylip.html).
+
+# Licence
+
+(c) Copyright 2003-2012 by Daniel Barker.  
+(c) Copyright 2013, 2014 by Daniel Barker and Maximilian Strobl.  
+(c) Copyright 2014 by Daniel Barker, Miguel Pinheiro and Maximilian Strobl.  
+(c) Copyright 2015 by Daniel Barker, Miguel Pinheiro, Maximilian Strobl
+and Chris Wood.  
+(c) Copyright 2019 by Daniel Barker, Miguel Pinheiro, Joseph Guscott,
+Fernando Guntoro, Maximilian Strobl and Chris Wood.  
+(c) Copyright 2022 by Joseph Guscott, Daniel Barker, Miguel Pinheiro,
+Chang Sik Kim, Fernando Guntoro, Maximilian Strobl, Chris Wood
+and Martyn Winn.
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+this list of conditions and the following disclaimer in the documentation
+and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors
+may be used to endorse or promote products derived from this software without
+specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 [Command-Line Options](https://github.com/phylolvb/lvb/wiki/Command-Line-Options)
 
 [Support](https://github.com/phylolvb/lvb/wiki/Support)
-
-[Acknowledgements](https://github.com/phylolvb/lvb/wiki/Acknowledgements)
