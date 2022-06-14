@@ -1,17 +1,17 @@
 This wiki guide relates to LVB 4.0 (June 2022)
 
-#### ***Downloading source code***
 
-Latest stable version:
 
-* [LVB 3.5](https://github.com/phylolvb/lvb/archive/refs/tags/3.5.tar.gz)
+#### ***Getting Started***
 
-Current version:
+***Download and Compile***
+
+To checkout the current source code and compile:
+
 ~~~~
-git clone https://github.com/phylolvb/lvb 
+git clone https://github.com/phylolvb/lvb
+cd lvb/
 ~~~~
-
-#### ***Compiling LVB***
 
 Serial array version:
 ~~~~
@@ -35,6 +35,11 @@ cd libs/mrmpi/mrmpi-7Apr14/src/
 make clean-all
 make mpicc
 ~~~ 
+
+
+Alternatively, the latest stable version can be downloaded and compiled:
+
+* [LVB.3.5.tar.gz](https://github.com/phylolvb/lvb/archive/refs/tags/3.5.tar.gz)
 
 [Command-Line Options](https://github.com/phylolvb/lvb/wiki/Command-Line-Options)
 
