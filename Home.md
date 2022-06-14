@@ -2,7 +2,8 @@ This wiki guide relates to LVB 4.0 (June 2022)
 
 
 
-#### ***Getting Started***
+Getting Started
+---
 
 ***Download and Compile***
 
@@ -36,8 +37,26 @@ make clean-all
 make mpicc
 ~~~ 
 
+Once compiled, you can ensure LVB will run smoothly on your machine by running the 44 tests located within the LVB test suite:
 
-Alternatively, the latest stable version can be downloaded ([LVB.3.5.tar.gz](https://github.com/phylolvb/lvb/archive/refs/tags/3.5.tar.gz)) and compiled:
+Serial array version:
+~~~~
+make test
+~~~~
+
+Hash version:
+~~~~
+make -f Makefile.HASH test
+~~~~
+
+MapReduce version:
+~~~~
+make -f Makefile.MAPREDUCE test
+~~~~
+
+Should any test fail, this may indicate that LVB may not work as intended on your machine.
+
+---
 
 [Command-Line Options](https://github.com/phylolvb/lvb/wiki/Command-Line-Options)
 
