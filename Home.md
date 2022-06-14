@@ -29,8 +29,6 @@ When compiling the MapReduce version of LVB, the MRMPI library may need to be re
 cd libs/mrmpi/mrmpi-7Apr14/src/
 make clean-all
 make mpicc
-cd ../../../../
-make -f Makefile.MAPREDUCE 
 ~~~ 
 
 [Command-Line Options](https://github.com/phylolvb/lvb/wiki/Command-Line-Options)
