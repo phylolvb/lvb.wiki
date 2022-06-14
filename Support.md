@@ -1,1 +1,0 @@
-Please send any questions or LVB bug reports to [Daniel Barker](mailto:Daniel.Barker@ed.ac.uk) or [Joseph Guscott](mailto:Joseph.Guscott@ed.ac.uk)
