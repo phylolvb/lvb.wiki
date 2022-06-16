@@ -64,8 +64,6 @@ make -f Makefile.MAPREDUCE test
 
 Should any test fail, this may indicate that LVB may not work as intended on your machine.
 
-# Tutorial
-
 # Command-line Options
 
 ***Help***
