@@ -39,4 +39,4 @@ LVB has been in active development since 2003.
 
 * August 1997. LVB 1.0A. Minor bug fixes. Also compiles for Windows.
 
-* October 1997. LVB 1.0. First release.
+* February 1997. LVB 1.0. First release.
