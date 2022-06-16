@@ -25,28 +25,25 @@ git clone https://github.com/phylolvb/lvb
 cd lvb/
 ~~~~
 
-Serial array version:
-~~~~
-make
-~~~~
-
-Hash version:
+Hash version (recommended):
 ~~~~
 make -f Makefile.HASH
 ~~~~
 
-MapReduce version:
+Array-based version:
 ~~~~
-make -f Makefile.MAPREDUCE
+make
 ~~~~
 
-When compiling the MapReduce version of LVB, the MRMPI library may need to be recompiled to work with some versions of the openMPI library. This can be achieved by:
-
+MapReduce version (requires MPI)  
+When compiling the MapReduce version of LVB, the MRMPI library may need to be recompiled to work with some versions of the openMPI library. This can be achieved by carrying out the following:
 ~~~
 cd libs/mrmpi/mrmpi-7Apr14/src/
 make clean-all
 make mpicc
-~~~ 
+cd ../../../../
+make -f Makefile.MAPREDUCE
+~~~
 
 Once compiled, you can ensure LVB will run smoothly on your machine by running the 44 tests located within the LVB test suite:
 
@@ -85,9 +82,9 @@ or
 ./lvb -h
 ~~~
 
-***Algorithm Selection***
+***Branch-Swapping Algorithm Selection***
 
-LVB has three branch-swapping algorithms for updating the current phylogenetic tree during its heuristic search. The first algorithm (-a0) utilises branch-swapping algorithms in an alternating procedure, interchanging between nearest-neighbour interchange (NNI) and subtree pruning-regrafting (SPR) for any given number of iterations as a method of refining topologies in a hill-climbing methodology. The second algorithm (-a1) incorporates tree bisection-reconnection (TBR) into the iterative alternating procedure of algorithm one. The third algorithm (-a2) operates a self-learning approach whereby branch-swapping algorithms are selected based on previous success/failures at identifying more parsimonious phylogenies.
+LVB has three branch-swapping algorithms for updating the current phylogenetic tree during its heuristic search. The first algorithm (-a0) utilises branch-swapping algorithms in an alternating procedure, interchanging between nearest-neighbour interchange (NNI) and subtree pruning-regrafting (SPR) for any given number of iterations as a method of refining topologies in a hill-climbing methodology (default). The second algorithm (-a1) incorporates tree bisection-reconnection (TBR) into the iterative alternating procedure of algorithm one (SEQ_TNS). The third algorithm (-a2) operates a self-learning approach whereby branch-swapping algorithms are selected based on previous success/failures at identifying more parsimonious phylogenies (PBS).
 
 Default,
 
@@ -137,7 +134,7 @@ but it is possible to define another name.
 ./lvb -i <InputFileName>
 ~~~
 
-***MSA Format*** 
+***Multiple Sequence Alignment Format*** 
 
 LVB can read matrices in PHYLIP 3.6 interleaved, PHYLIP 3.6 sequential, FASTA, Nexus, and Clustal format.
 Use this option to specify what format your data is [phylip|fasta|nexus|clustal].
@@ -247,7 +244,7 @@ Other selected published work:
 
 # Acknowledgements
 
-Most of the above documentation for infile is taken from the PHYLIP manual. We wish to thank Joe Felsenstein for making PHYLIP freely available [(Felsenstein 1993)](https://evolution.genetics.washington.edu/phylip.html).
+Some parts of the test suite use input files from the PHYLIP manual. We wish to thank Joe Felsenstein for making PHYLIP freely available [(Felsenstein 1993)](https://evolution.genetics.washington.edu/phylip.html).
 
 # Licence
 
