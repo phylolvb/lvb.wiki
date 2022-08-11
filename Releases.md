@@ -1,5 +1,9 @@
 LVB has been in active development since 2003.
 
+* August 2022. LVB 4.1. Addition of a rudimentary MPI algorithm and removal of the MapReduce Algorithm.
+
+* June 2022. LVB 4.0. Addition of two new topology comparison algorithms (MapReduce and Hashing).
+
 * February 2019. LVB 3.5. Addition of two new branch-swapping algorithms.
 
 * October 2015. LVB 3.4. Major increase to speed.
