@@ -23,33 +23,13 @@ To checkout the current source code and compile:
 ~~~~
 git clone https://github.com/phylolvb/lvb
 cd lvb/
-~~~~
-
-Hash version (recommended):
-~~~~
-make -f Makefile.HASH
-~~~~
-
-Array-based version:
-~~~~
 make
-~~~~
-
-MPI version:
-~~~~
-make -f Makefile.MPI
 ~~~~
 
 Once compiled, you can ensure LVB will run smoothly on your machine by running the 44 tests located within the LVB test suite:
 
-Serial array version:
 ~~~~
 make test
-~~~~
-
-Hash version:
-~~~~
-make -f Makefile.HASH test
 ~~~~
 
 Should any test fail, this may indicate that LVB may not work as intended on your machine.
