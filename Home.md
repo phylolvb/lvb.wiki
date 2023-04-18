@@ -26,7 +26,7 @@ cd lvb/
 make
 ~~~~
 
-Once compiled, you can ensure LVB will run smoothly on your machine by running the 44 tests located within the LVB test suite:
+Once compiled, ensure LVB will run smoothly on your machine by running all tests located within the LVB test suite:
 
 ~~~~
 make test
