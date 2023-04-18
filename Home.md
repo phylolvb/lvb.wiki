@@ -200,7 +200,7 @@ If you use LVB, please cite the following paper:
 
 Other selected published work:
 
-* Strobl MA, Barker D (2016) On simulated annealing phase transitions in phylogeny reconstruction. *Molecular Phylogenetics and Evolution*, **101**, 46-55. https://dx.doi.org/10.1016/j.ympev.2016.05.001
+* Strobl MA, Barker D (2016) On simulated annealing phase transitions in phylogeny reconstruction. *Molecular Phylogenetics and Evolution*, **101**, 46-55. https://doi.org/10.1016/j.ympev.2016.05.001
 * Barker D (1999) Simulated annealing in the Search for Phylogenetic Trees. PhD Thesis, University of Edinburgh. [http](https://hdl.handle.net/1842/10326)[s](https://hdl.handle.net/1842/10326)[://hdl.handle.net/1842/10326](https://hdl.handle.net/1842/10326)
 
 # Acknowledgements
